@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Rock-Paper-Scissors 🎮</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rock-Paper-Scissors Game for Kids 🎈</h1>
+        <p id="status">Waiting for players...</p>
+
+        <div id="choices">
+            <button onclick="play('rock')" class="choice-btn">🪨 Rock</button>
+            <button onclick="play('paper')" class="choice-btn">📄 Paper</button>
+            <button onclick="play('scissors')" class="choice-btn">✂️ Scissors</button>
+        </div>
+
+        <div id="result">Make your move!</div>
+
+        <div id="scoreboard">
+            <h3>Scoreboard 🏆</h3>
+            <p>Player 1: <span id="player1-score">0</span></p>
+            <p>Player 2: <span id="player2-score">0</span></p>
+        </div>
+
+        <div id="final-winner" style="display: none;">
+            <h2 id="winner-text">🎊 Congratulations! 🎊</h2>
+        </div>
+
+        <button id="reset-btn" onclick="resetGame()">🔄 Reset Game</button>
+    </div>
+    <div id="final-winner" style="display: none;">
+        <h2 id="winner-text">🎊 Congratulations! 🎊</h2>
+    </div>
+    
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
